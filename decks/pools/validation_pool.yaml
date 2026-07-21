@@ -1,0 +1,37 @@
+purpose: Active V6 model selection only; never train against these exact opponents.
+opponents:
+- label: ppo_v6_compact_b_bank_49
+  archetype: Hydrapple ex
+  model_path: models/validation/v6/ppo_v6_deck_bank_49_compact_b.zip
+  deck: bank_49
+  policy_family: compact_b
+- label: ppo_v6_compact_a_bank_11
+  archetype: N's Zoroark ex
+  model_path: models/validation/v6/ppo_v6_deck_bank_11_compact_a.zip
+  deck: bank_11
+  policy_family: compact_a
+- label: ppo_v6_compact_b_bank_25
+  archetype: Espeon ex
+  model_path: models/validation/v6/ppo_v6_deck_bank_25_compact_b.zip
+  deck: bank_25
+  policy_family: compact_b
+- label: ppo_v6_compact_c_bank_36
+  archetype: Rillaboom
+  model_path: models/validation/v6/ppo_v6_deck_bank_36_compact_c.zip
+  deck: bank_36
+  policy_family: compact_c
+- label: ppo_v6_compact_b_bank_84
+  archetype: Mega Lopunny ex
+  model_path: models/validation/v6/ppo_v6_deck_bank_84_compact_b.zip
+  deck: bank_84
+  policy_family: compact_b
+- label: ppo_v6_compact_c_bank_14
+  archetype: Alakazam
+  model_path: models/validation/v6/ppo_v6_deck_bank_14_compact_c.zip
+  deck: bank_14
+  policy_family: compact_c
+- label: rule_bot_aggressive_bank100
+  archetype: Mega Starmie ex
+  model_path: rule_based:aggressive
+  deck: bank_100
+  policy_family: rule_based

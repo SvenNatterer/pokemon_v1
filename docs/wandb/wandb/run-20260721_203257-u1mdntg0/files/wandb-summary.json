@@ -1,0 +1,1 @@
+{"_wandb":{"runtime":33},"steps":1002,"_timestamp":1.784658812144346e+09,"value_loss":106.58356094360352,"episode":50,"_step":49,"fps":1581.7864119765384,"policy_loss":7.376637199740799e-06,"_runtime":33,"opponent_id":"random_bot","opponent_type":"rule_anchor","entropy":1.3862904012203217,"reward":0}

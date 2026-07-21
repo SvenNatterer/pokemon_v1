@@ -1,0 +1,44 @@
+{
+  "os":  "macOS-26.5.1-arm64-arm-64bit",
+  "python":  "CPython 3.12.2",
+  "startedAt":  "2026-07-21T18:32:57.396501Z",
+  "args":  [
+    "--deck",
+    "bank_38",
+    "--use-wandb",
+    "--num-episodes",
+    "50"
+  ],
+  "program":  "/Users/svennatterer/Documents/GitHub/Kaggle/pokemon_v1/scripts/train.py",
+  "codePath":  "scripts/train.py",
+  "codePathLocal":  "scripts/train.py",
+  "git":  {
+    "remote":  "https://github.com/SvenNatterer/pokemon_v1.git"
+  },
+  "email":  "s.natterer@campus.lmu.de",
+  "root":  "/Users/svennatterer/Documents/GitHub/Kaggle/pokemon_v1/docs/wandb",
+  "host":  "Mac.fritz.box",
+  "executable":  "/Users/svennatterer/miniconda3/bin/python",
+  "cpu_count":  8,
+  "cpu_count_logical":  8,
+  "disk":  {
+    "/":  {
+      "total":  "245107195904",
+      "used":  "235486892032"
+    }
+  },
+  "memory":  {
+    "total":  "8589934592"
+  },
+  "apple":  {
+    "name":  "Apple M3",
+    "ecpuCores":  4,
+    "pcpuCores":  4,
+    "gpuCores":  10,
+    "memoryGb":  8,
+    "swapTotalBytes":  "3221225472",
+    "ramTotalBytes":  "8589934592",
+    "macModel":  "Mac15,13"
+  },
+  "writerId":  "qng6pc96wt2qdzjcqvcuba3x4emt9cwk"
+}

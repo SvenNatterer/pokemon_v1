@@ -1,0 +1,31 @@
+opponents:
+- label: ppo_v6_compact_a_bank_99
+  archetype: Arboliva ex
+  model_path: models/holdout/v6/ppo_v6_deck_bank_99_compact_a.zip
+  deck: bank_99
+  policy_family: compact_a
+- label: ppo_v6_compact_b_bank_3
+  archetype: Dragapult ex
+  model_path: models/holdout/v6/ppo_v6_deck_bank_3_compact_b.zip
+  deck: bank_3
+  policy_family: compact_b
+- label: ppo_v6_compact_c_bank_14
+  archetype: Alakazam
+  model_path: models/holdout/v6/ppo_v6_deck_bank_14_compact_c.zip
+  deck: bank_14
+  policy_family: compact_c
+- label: ppo_v6_compact_a_bank_24
+  archetype: Mega Kangaskhan ex
+  model_path: models/holdout/v6/ppo_v6_deck_bank_24_compact_a.zip
+  deck: bank_24
+  policy_family: compact_a
+- label: ppo_v6_compact_b_bank_63
+  archetype: Hop's Trevenant
+  model_path: models/holdout/v6/ppo_v6_deck_bank_63_compact_b.zip
+  deck: bank_63
+  policy_family: compact_b
+- label: ppo_v6_compact_c_bank_70
+  archetype: Hydrapple ex
+  model_path: models/holdout/v6/ppo_v6_deck_bank_70_compact_c.zip
+  deck: bank_70
+  policy_family: compact_c

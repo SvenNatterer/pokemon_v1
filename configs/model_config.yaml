@@ -1,0 +1,33 @@
+# V6-Compact Relational Model Hyperparameters
+model:
+  architecture: "RecurrentPPO"
+
+  observation:
+    num_entity_slots: 12
+    entity_feature_dim: 36
+    entity_pre_evolutions_max: 3
+    entity_energy_cards_max: 8
+    hand_card_slots: 24
+    discard_card_slots: 60
+    prize_card_slots: 12
+    revealed_card_slots: 120
+    search_card_slots: 60
+    looking_card_slots: 60
+    own_deck_slots: 60
+    context_card_slots: 3
+    log_card_slots: 10
+    global_status_dim: 64
+    aux_target_dim: 2000
+
+  action_space:
+    max_option_slots: 65
+    stop_action_index: 65
+    max_action_slots: 66  # 65 legal options + 1 STOP action
+    option_feature_dim: 21
+
+  recurrent_core:
+    card_embed_dim: 32
+    actor_lstm_units: 256
+    critic_lstm_units: 256
+    num_lstm_layers: 1
+    shared_encoder_dim: 128

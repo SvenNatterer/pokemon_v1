@@ -1,0 +1,31 @@
+# Training & Opponent League Configuration
+ppo:
+  learning_rate: 3.0e-4
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_eps: 0.2
+  entropy_coef: 0.01
+  value_coef: 0.5
+  batch_size: 256
+  ppo_epochs: 4
+
+league:
+  pfsp:
+    enabled: true
+    max_history_checkpoints: 50
+    anchor_bot_weight: 0.2
+    sampling_temperature: 1.0
+    checkpoint_dir: "checkpoints"
+    snapshot_interval_episodes: 10
+    warmup_episodes: 5
+
+  evaluation:
+    arena_eval_episodes: 20
+    validation_league_episodes: 100
+    final_holdout_episodes: 200
+
+wandb:
+  enabled: false
+  project: "kaggle_pokemon"
+
+
